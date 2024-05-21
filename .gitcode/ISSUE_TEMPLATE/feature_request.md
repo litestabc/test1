@@ -3,7 +3,7 @@ name: Feature request
 about: Suggest an idea for this project
 title: ''
 labels: ["bug"]
-assignees: 'yangming'
+assignees: 'qq_45425475'
 
 ---
 
