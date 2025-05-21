@@ -61,7 +61,7 @@ https://gitee.com/mirrors_earwig/git-repo-updater,200
 https://gitee.com/mirrors_ilanschnell/bitarray,200
 https://gitee.com/mirrors_scrapy/dirbot,200
 https://gitee.com/mirrors_chrippa/livestreamer,200
-https://gitee.com/kjgong/basemap,200
+https://gitee.com/kjgong/basemap,200111
 https://gitee.com/mirrors_dtcooper/python-fitparse,200
 https://gitee.com/mirrors_crossbario/autobahn-python,200
 https://gitee.com/mirrors_splunk/splunk-sdk-python,200
