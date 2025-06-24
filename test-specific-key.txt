@@ -1,0 +1,4 @@
+这是一个使用特定GPG密钥签名的测试文件。
+
+使用的密钥ID: C8BE602FF0C2E4587032EFFF408E95FA876D6451
+用户: yuzhewang (verified) <941729472@qq.com> 
