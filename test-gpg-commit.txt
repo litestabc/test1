@@ -1,0 +1,9 @@
+这是一个用于测试GPG签名提交的文件。
+
+创建时间: $(date)
+目的: 演示如何使用GPG密钥进行Git提交签名
+
+GPG密钥信息:
+- 密钥ID: 4E4A42F7020EC7D8F6FEFD947E72D2F728086AA4
+- 用户: lijiadong (gitcode) <941729472@qq.com>
+- 类型: RSA 4096位 
