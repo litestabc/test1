@@ -78,7 +78,7 @@ https://gitee.com/mirrors_titoBouzout/SideBarEnhancements,200
 https://gitee.com/mirrors_behave/behave,200
 https://gitee.com/mirrors_dfm/emcee,200
 https://gitee.com/mirrors_saffsd/langid.py,200
-https://gitee.com/mirrors_mobolic/facebook-sdk,200
+https://gitee.com/mirrors_mobolic/facebook-sdk,20021
 https://gitee.com/mirrors/xunlei-lixian,200
 https://gitee.com/mirrors_SublimeText/LaTeXTools,200
 https://gitee.com/will_1015/brat,200
